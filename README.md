@@ -152,6 +152,10 @@ java "-Dspring.profiles.active=offline" -jar target\api-regime-geral.jar
 
 Execute o JAR a partir da raiz do projeto, para que `./calculadora/db` seja encontrado.
 
+### 7. Usar a tela de cálculo no navegador
+
+Com a aplicação rodando, abra `http://localhost:8080/api/calculo.html`. A tela, em português, permite informar a data, o estado, o município e os itens (NCM/NBS, CST, cClassTrib, valor e Imposto Seletivo), consulta as tabelas oficiais da própria API e mostra a CBS, o IBS e o IS de cada item, com os totais e a memória de cálculo. Ela usa o endpoint `POST /calculadora/observabilidade/regime-geral`, sem alterar a lógica de cálculo. O arquivo fica em `src/main/resources/static/calculo.html`.
+
 ---
 
 ## Referências

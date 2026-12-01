@@ -25,3 +25,7 @@ replay_pid*
 
 # build
 .mirror-manifest
+
+# Saídas locais de build e banco gerado pelo Flyway
+target/
+calculadora/
